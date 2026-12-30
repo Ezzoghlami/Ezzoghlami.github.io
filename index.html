@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Mohamed Ezzoghlami — Cloud &amp; DevOps Engineering</title>
-<meta name="description" content="Mohamed Ezzoghlami — Final-year Cloud &amp; DevOps engineering student at ESPRIT. AWS EKS, Kubernetes, Terraform, GitOps, CI/CD. Seeking final-year internship." />
+<meta name="description" content="Mohamed Ezzoghlami — Final-year Cloud Computing student at ESPRIT. Kubernetes, AWS EKS, GitOps, DevSecOps, and LLM-assisted incident analysis." />
 <meta name="author" content="Mohamed Ezzoghlami" />
 <meta name="theme-color" content="#0B0E11" />
 <meta property="og:title" content="Mohamed Ezzoghlami — Cloud &amp; DevOps" />
-<meta property="og:description" content="Building production Kubernetes platforms on AWS — Terraform, GitOps, observability, and AI-assisted incident response." />
+<meta property="og:description" content="Kubernetes platforms on AWS, GitOps image remediation with PatchPilot, and LLM-assisted incident analysis." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://ezzoghlami.github.io/" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -152,7 +152,7 @@
   .mobile-nav a:hover, .mobile-nav a.active{ color:var(--green); }
 
   @media (max-width: 860px){
-    nav{ display:none; } 
+    nav{ display:none; }
     .menu-btn{ display:inline-flex; }
   }
   @media (max-width: 520px){
@@ -718,16 +718,15 @@
     <div class="aurora aurora-b" aria-hidden="true"></div>
     <div class="hero-copy">
       <div class="hero-brand-block">
-        <div class="avail"><span class="pulse-ring"></span> open for final-year internship · late 2026 / early 2027</div>
+        <div class="avail"><span class="pulse-ring"></span> final-year Cloud · DevOps · DevSecOps · ESPRIT</div>
         <h1 class="brand">
           <span class="line">Mohamed</span>
           <span class="line accent">Ezzoghlami</span>
         </h1>
         <p class="hero-hook"><span class="tick">$</span>infrastructure that ships itself.</p>
-        <p class="hero-role">Cloud &amp; DevOps Engineering<span class="sep">·</span>ESPRIT, Tunisia</p>
+        <p class="hero-role">Cloud &amp; DevOps Engineering<span class="sep">·</span>Ariana, Tunisia</p>
       </div>
-      <p class="hero-sub">I design, provision, and operate production-grade Kubernetes platforms on AWS —
-        Terraform for infra, GitOps for delivery, and an AI-assisted layer for when things break at 2am.</p>
+      <p class="hero-sub">I build multi-environment Kubernetes platforms on AWS EKS, close the image-vulnerability loop with GitOps, and use a self-hosted LLM when production actually breaks.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">&rarr; view_projects</a>
         <a class="btn btn-ghost" id="cvDownloadBtn" href="assets/cv-mohamed-ezzoghlami.pdf" download="Mohamed-Ezzoghlami-CV.pdf">
@@ -750,7 +749,7 @@
           <div class="line l3"><span class="prompt-sym">$</span> <span class="cmd">kubectl get internship-status</span></div>
           <div class="line l4 out ready">READY&nbsp;&nbsp;1/1&nbsp;&nbsp;Running&nbsp;&nbsp;<span class="key">seeking final-year internship</span></div>
           <div class="line l5"><span class="prompt-sym">$</span> <span class="cmd">stack --list</span></div>
-          <div class="line l6 out">aws · eks · terraform · argocd · prometheus · ollama</div>
+          <div class="line l6 out">eks · argocd · kyverno · cosign · grype · ollama</div>
           <div class="line l7"><span class="prompt-sym">$</span> <span class="cmd">./trace-deploy.sh</span><span class="cursor"></span></div>
         </div>
         <div class="flow" id="flowDiagram" aria-hidden="true">
@@ -774,14 +773,14 @@
       <div class="section-tag">about</div>
       <h2 class="section-title">From <code style="font-family:var(--mono);color:var(--blue);">terraform apply</code> to production — and everything that breaks in between.</h2>
       <div class="about-text">
-        <p>I'm a <strong>final-year Cloud Computing engineering student at ESPRIT</strong>, looking
-          for a final-year internship starting <strong>late 2026 / early 2027</strong>.</p>
-        <p>Over two months at Smartovate I built and operated an <strong>AWS Kubernetes platform</strong>
-          end to end: infrastructure as code, GitOps delivery, security hardening, observability, and
-          production incident response — not a tutorial project, a real deployment with real outages.</p>
-        <p>I've also worked in <strong>hybrid and private-cloud</strong> environments, self-hosting and
-          administering an OpenStack-based Kubernetes cluster with Ansible for <strong>PRISM</strong>,
-          connected to an Azure-hosted frontend.</p>
+        <p>I'm a <strong>final-year Cloud Computing engineering student at ESPRIT</strong> (2024–2027),
+          focused on Kubernetes, GitOps, and DevSecOps.</p>
+        <p>At Smartovate I built and operated an <strong>AWS EKS platform</strong> end to end:
+          Terraform, a single Argo CD ApplicationSet for 21 deployments, keyless CI/CD, and live incident response.
+          On top of that platform, a self-hosted LLM turns Alertmanager alerts into emailed root-cause summaries.</p>
+        <p>The newest project, <strong>PatchPilot</strong>, scans running images, ranks what is actually exploitable,
+          and opens a GitOps pull request toward a safer image — a human still merges. I've also shipped hybrid-cloud
+          work (<strong>PRISM</strong> on OpenStack and Azure) and a containerized fraud-detection API.</p>
       </div>
     </div>
   </section>
@@ -799,9 +798,12 @@
           <div class="panel-body">
             <span class="skill-pill core"><span class="p-ico"></span>AWS (EKS · ECR · IAM · VPC · ALB)</span>
             <span class="skill-pill core"><span class="p-ico"></span>Kubernetes &amp; Helm</span>
+            <span class="skill-pill"><span class="p-ico"></span>k3d</span>
             <span class="skill-pill"><span class="p-ico"></span>Docker</span>
             <span class="skill-pill"><span class="p-ico"></span>Azure</span>
             <span class="skill-pill"><span class="p-ico"></span>OpenStack</span>
+            <span class="skill-pill"><span class="p-ico"></span>ingress-nginx</span>
+            <span class="skill-pill"><span class="p-ico"></span>cert-manager</span>
           </div>
         </div>
 
@@ -810,15 +812,28 @@
           <div class="panel-body">
             <span class="skill-pill core"><span class="p-ico"></span>Terraform</span>
             <span class="skill-pill core"><span class="p-ico"></span>ArgoCD (GitOps)</span>
-            <span class="skill-pill"><span class="p-ico"></span>GitHub Actions</span>
-            <span class="skill-pill"><span class="p-ico"></span>OIDC</span>
-            <span class="skill-pill"><span class="p-ico"></span>Trivy</span>
+            <span class="skill-pill"><span class="p-ico"></span>GitHub Actions · OIDC</span>
+            <span class="skill-pill"><span class="p-ico"></span>GHCR</span>
+            <span class="skill-pill"><span class="p-ico"></span>Jenkins</span>
             <span class="skill-pill"><span class="p-ico"></span>Ansible</span>
+            <span class="skill-pill"><span class="p-ico"></span>SonarQube</span>
           </div>
         </div>
 
         <div class="skill-panel" data-tilt data-accent="amber">
-          <div class="panel-head"><span class="ph-title">observability &amp; reliability</span><span class="ph-id">03</span></div>
+          <div class="panel-head"><span class="ph-title">devsecops</span><span class="ph-id">03</span></div>
+          <div class="panel-body">
+            <span class="skill-pill core"><span class="p-ico"></span>Trivy · Grype · Syft</span>
+            <span class="skill-pill core"><span class="p-ico"></span>Cosign · Kyverno</span>
+            <span class="skill-pill"><span class="p-ico"></span>External Secrets · IRSA</span>
+            <span class="skill-pill"><span class="p-ico"></span>NetworkPolicies · RBAC</span>
+            <span class="skill-pill"><span class="p-ico"></span>Linkerd mTLS</span>
+            <span class="skill-pill"><span class="p-ico"></span>Kopf controllers</span>
+          </div>
+        </div>
+
+        <div class="skill-panel" data-tilt data-accent="blue">
+          <div class="panel-head"><span class="ph-title">observability &amp; reliability</span><span class="ph-id">04</span></div>
           <div class="panel-body">
             <span class="skill-pill core"><span class="p-ico"></span>Prometheus &amp; Grafana</span>
             <span class="skill-pill"><span class="p-ico"></span>Loki</span>
@@ -826,21 +841,21 @@
             <span class="skill-pill"><span class="p-ico"></span>HPA &amp; Cluster Autoscaler</span>
             <span class="skill-pill"><span class="p-ico"></span>Velero</span>
             <span class="skill-pill"><span class="p-ico"></span>Argo Rollouts</span>
-            <span class="skill-pill"><span class="p-ico"></span>Linkerd</span>
+            <span class="skill-pill"><span class="p-ico"></span>Alertmanager</span>
           </div>
         </div>
 
         <div class="skill-panel" data-tilt data-accent="green">
-          <div class="panel-head"><span class="ph-title">languages &amp; data</span><span class="ph-id">04</span></div>
+          <div class="panel-head"><span class="ph-title">languages, data &amp; llm</span><span class="ph-id">05</span></div>
           <div class="panel-body">
             <span class="skill-pill core"><span class="p-ico"></span>Java / Spring Boot</span>
             <span class="skill-pill core"><span class="p-ico"></span>Python / FastAPI</span>
             <span class="skill-pill"><span class="p-ico"></span>JavaScript / Angular</span>
-            <span class="skill-pill"><span class="p-ico"></span>C</span>
             <span class="skill-pill"><span class="p-ico"></span>PostgreSQL</span>
             <span class="skill-pill"><span class="p-ico"></span>MySQL</span>
             <span class="skill-pill"><span class="p-ico"></span>Oracle</span>
-            <span class="skill-pill"><span class="p-ico"></span>Scikit-learn / XGBoost</span>
+            <span class="skill-pill"><span class="p-ico"></span>Ollama · RAG</span>
+            <span class="skill-pill"><span class="p-ico"></span>XGBoost</span>
           </div>
         </div>
 
@@ -888,7 +903,7 @@
           <div class="stage-rail"><div class="stage-dot"></div><div class="stage-line"><span class="pulse-dot" style="animation-delay:1.2s"></span></div></div>
           <div class="stage-content">
             <div class="stage-label">04 · Secure</div>
-            <div class="stage-body">Hardened production with Secrets Manager via <strong>IRSA</strong>, Kubernetes <strong>NetworkPolicies</strong>, and <strong>RBAC</strong> across three service-account tiers.</div>
+            <div class="stage-body">Hardened production with <strong>External Secrets / IRSA</strong>, default-deny <strong>NetworkPolicies</strong>, RBAC, TLS via <strong>cert-manager</strong>, and <strong>Linkerd mTLS</strong>.</div>
           </div>
         </div>
 
@@ -956,30 +971,64 @@
               <div class="repo-head">
                 <div class="repo-name">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.83 1.22.83.71 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>
-                  EKSMEDZ
+                  patchpilot
                 </div>
-                <span class="repo-badge">featured</span>
+                <span class="repo-badge">featured · dec 2026</span>
               </div>
-              <p class="repo-desc">Production-grade Kubernetes microservices platform on Amazon EKS: <code>config-server</code>, <code>discovery-server</code>, <code>api-gateway</code>, and domain services — plus a from-scratch <strong>ai-incident-analyzer</strong>, Linkerd mesh, and Velero backups defined as GitOps manifests.</p>
+              <p class="repo-desc">GitOps remediation for Kubernetes images. GitHub Actions builds the app, writes an SBOM with <strong>Syft</strong>, signs it keylessly with <strong>Cosign</strong>, and <strong>Grype</strong> opens a pull request only when the new image is safer. A human merges. <strong>Argo CD</strong> deploys it, <strong>Kyverno</strong> rejects unsigned images, and a Python <strong>Kopf</strong> controller ranks findings with CISA KEV and EPSS.</p>
+              <p class="repo-desc">On the demo app, after two pull requests: P1 findings <strong>10 → 0</strong>, known-exploited <strong>2 → 0</strong>, total detections <strong>566 → 239</strong>.</p>
               <div class="repo-tags">
-                <span class="tag">Terraform</span><span class="tag">EKS</span><span class="tag">ArgoCD</span><span class="tag">GitHub Actions</span><span class="tag">OIDC</span><span class="tag">Ollama</span>
+                <span class="tag">Kopf</span><span class="tag">Syft</span><span class="tag">Cosign</span><span class="tag">Grype</span><span class="tag">Kyverno</span><span class="tag">Argo CD</span><span class="tag">k3d</span>
               </div>
               <div class="repo-foot">
-                <span><span class="lang-dot" style="background:#00ADD8"></span>Go Template · Java</span>
-                <a href="https://github.com/Ezzoghlami/smartovate-gitops" target="_blank" rel="noopener">gitops repo ↗</a>
+                <span><span class="lang-dot" style="background:#3572A5"></span>Python</span>
+                <span>
+                  <a href="https://github.com/Ezzoghlami/patchpilot" target="_blank" rel="noopener">view repo ↗</a>
+                  &nbsp;·&nbsp;
+                  <a href="https://github.com/Ezzoghlami/patchpilot-gitops" target="_blank" rel="noopener">gitops ↗</a>
+                </span>
               </div>
             </div>
-            <pre class="arch" aria-hidden="true"><span class="hi">┌─ AWS ─────────────────────┐</span>
-│  VPC · EKS · ECR · IAM    │
+            <pre class="arch" aria-hidden="true"><span class="hi">┌─ CI ──────────────────────┐</span>
+│  build · Syft · Cosign    │
+│  keyless sign → GHCR      │
 │         │                 │
-│    <span class="mu">ArgoCD ApplicationSet</span>  │
-│     ├─ config-server      │
-│     ├─ discovery-server   │
-│     ├─ api-gateway        │
-│     └─ domain services    │
+│  <span class="mu">Grype → pull request</span>     │
+│         │  human merge    │
+│  Argo CD · Kyverno        │
 │         │                 │
-│  Prom · Loki · <span class="hi">Ollama</span>     │
+│  Kopf · Prom · Grafana    │
 <span class="hi">└───────────────────────────┘</span></pre>
+          </div>
+        </div>
+
+        <div class="repo-card" data-tilt>
+          <div class="repo-head">
+            <div class="repo-name"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.83 1.22.83.71 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>smartovate-gitops</div>
+            <span class="repo-badge">eksmedz</span>
+          </div>
+          <p class="repo-desc">GitOps source of truth for 7 Spring Boot microservices on Amazon EKS, across dev, staging, and prod — 21 deployments from one Argo CD <code>ApplicationSet</code>, with self-heal. Includes canary rollouts, Linkerd, Velero, and the <strong>ai-incident-analyzer</strong>.</p>
+          <div class="repo-tags">
+            <span class="tag">Terraform</span><span class="tag">EKS</span><span class="tag">Argo CD</span><span class="tag">OIDC</span><span class="tag">Helm</span>
+          </div>
+          <div class="repo-foot">
+            <span><span class="lang-dot" style="background:#00ADD8"></span>Go Template</span>
+            <a href="https://github.com/Ezzoghlami/smartovate-gitops" target="_blank" rel="noopener">view repo ↗</a>
+          </div>
+        </div>
+
+        <div class="repo-card" data-tilt>
+          <div class="repo-head">
+            <div class="repo-name">ai-incident-analyzer</div>
+            <span class="repo-badge">eksmedz · 2026</span>
+          </div>
+          <p class="repo-desc">Alertmanager fires, the service pulls Prometheus and Loki context, a self-hosted <strong>Ollama</strong> model writes the root cause, and the summary goes out by email. Validated on real incidents from the EKS platform: NAT Gateway outage, VPC CNI IP exhaustion, and <code>CrashLoopBackOff</code>.</p>
+          <div class="repo-tags">
+            <span class="tag">Ollama</span><span class="tag">Alertmanager</span><span class="tag">Prometheus</span><span class="tag">Loki</span>
+          </div>
+          <div class="repo-foot">
+            <span><span class="lang-dot" style="background:#3572A5"></span>Python</span>
+            <a href="https://github.com/Ezzoghlami/smartovate-gitops" target="_blank" rel="noopener">in gitops repo ↗</a>
           </div>
         </div>
 
@@ -987,7 +1036,7 @@
           <div class="repo-head">
             <div class="repo-name"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.83 1.22.83.71 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>PRISM</div>
           </div>
-          <p class="repo-desc">Hybrid-cloud, AI-powered LMS — <code>PrismApplication</code> (Spring Boot on Ansible-provisioned OpenStack/K8s) and <code>PrismApplicationFront</code> (Angular on Azure) with chatbot &amp; RAG-based course assistance.</p>
+          <p class="repo-desc">Hybrid-cloud LMS, selected for the ESPRIT Bal des Projets 2026. Spring Boot on Kubernetes in a private OpenStack cloud (Ansible), Angular frontend on Azure over a secure tunnel, MySQL, and a chatbot with RAG.</p>
           <div class="repo-tags">
             <span class="tag">OpenStack</span><span class="tag">Azure</span><span class="tag">Ansible</span><span class="tag">Spring Boot</span><span class="tag">Angular</span><span class="tag">RAG</span>
           </div>
@@ -1001,7 +1050,7 @@
           <div class="repo-head">
             <div class="repo-name"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.83 1.22.83.71 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>fraud-detection-cloud</div>
           </div>
-          <p class="repo-desc">Anomaly-based fraud detection (XGBoost + Isolation Forest) behind a FastAPI <code>/predict</code> endpoint, PostgreSQL for results, and a Streamlit dashboard — Dockerized and deployed on Render.</p>
+          <p class="repo-desc">REST API in FastAPI serving an XGBoost fraud model, PostgreSQL for results, containerized with Docker and deployed on Render, with a Streamlit dashboard on top.</p>
           <div class="repo-tags">
             <span class="tag">XGBoost</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Streamlit</span>
           </div>
@@ -1044,16 +1093,31 @@
 
         <div class="repo-card" data-tilt>
           <div class="repo-head">
-            <div class="repo-name">PARKY</div>
-            <span class="repo-badge" style="color:var(--text-faint);border-color:var(--line);">private</span>
+            <div class="repo-name">emnaoptic.tn</div>
+            <span class="repo-badge">freelance · 2026</span>
           </div>
-          <p class="repo-desc">Smart parking management desktop app: admin dashboard for parkings &amp; staff, reservation flow for end users, and feedback sorted by availability and rating.</p>
+          <p class="repo-desc">Client e-commerce site for an optics shop, hosted on OVH. Storefront, catalog, and the operational pieces a small shop actually uses day to day.</p>
           <div class="repo-tags">
-            <span class="tag">C</span><span class="tag">GTK/Glade</span><span class="tag">MySQL</span>
+            <span class="tag">E-commerce</span><span class="tag">OVH</span><span class="tag">Freelance</span>
           </div>
           <div class="repo-foot">
-            <span><span class="lang-dot" style="background:#555555"></span>C</span>
-            <span>not public yet</span>
+            <span><span class="lang-dot" style="background:#E0A458"></span>Web</span>
+            <a href="https://emnaoptic.tn" target="_blank" rel="noopener">live site ↗</a>
+          </div>
+        </div>
+
+        <div class="repo-card" data-tilt>
+          <div class="repo-head">
+            <div class="repo-name">CareLink data center</div>
+            <span class="repo-badge">design · 2026</span>
+          </div>
+          <p class="repo-desc">Data-center design with a disaster-recovery plan for the CareLink group: 3 sites, about 1,050 employees, aligned with TIA-942.</p>
+          <div class="repo-tags">
+            <span class="tag">TIA-942</span><span class="tag">PRA</span><span class="tag">3 sites</span>
+          </div>
+          <div class="repo-foot">
+            <span><span class="lang-dot" style="background:#6C93EF"></span>Architecture</span>
+            <span>design study</span>
           </div>
         </div>
 
@@ -1088,7 +1152,7 @@
               <div class="org">Tunisia</div>
             </div>
           </div>
-          <p class="lang-line"><strong>Languages —</strong> Arabic (Fluent) · English (B2) · French (B2)</p>
+          <p class="lang-line"><strong>Languages —</strong> Arabic (Fluent) · English (B2, TOEIC) · French (B2) · German (A2)</p>
           <p class="lang-line"><strong>Activities —</strong> IEEEXtreme 19.0 (2025) · IEEE Student Branch member</p>
         </div>
 
@@ -1114,46 +1178,50 @@
             <div class="cred-card" data-tilt>
               <div class="cred-mark ibm">IBM</div>
               <div class="cred-info">
-                <div class="cred-name">Cloud Fundamentals</div>
+                <div class="cred-name">Cloud Computing Fundamentals</div>
                 <div class="cred-issuer">IBM SkillsBuild</div>
               </div>
               <div class="cred-check"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.7 3.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3-3a1 1 0 1 1 1.4-1.4L6 9.6l6.3-6.3a1 1 0 0 1 1.4 0z"/></svg><span>verified</span></div>
             </div>
             <div class="cred-card" data-tilt>
-              <div class="cred-mark ibm">IBM</div>
+              <div class="cred-mark aws">AWS</div>
               <div class="cred-info">
-                <div class="cred-name">Journey to Cloud</div>
-                <div class="cred-issuer">IBM SkillsBuild</div>
+                <div class="cred-name">Academy Graduate — Cloud Operations (40h)</div>
+                <div class="cred-issuer">AWS Academy · Credly</div>
               </div>
               <div class="cred-check"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.7 3.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3-3a1 1 0 1 1 1.4-1.4L6 9.6l6.3-6.3a1 1 0 0 1 1.4 0z"/></svg><span>verified</span></div>
             </div>
             <div class="cred-card" data-tilt>
-              <div class="cred-mark ets">ETS</div>
+              <div class="cred-mark aws">AWS</div>
               <div class="cred-info">
-                <div class="cred-name">TOEIC Listening &amp; Reading (2022)</div>
-                <div class="cred-issuer">ETS</div>
+                <div class="cred-name">Cloud Security Foundations (20h)</div>
+                <div class="cred-issuer">AWS Academy · Credly</div>
               </div>
               <div class="cred-check"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.7 3.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3-3a1 1 0 1 1 1.4-1.4L6 9.6l6.3-6.3a1 1 0 0 1 1.4 0z"/></svg><span>verified</span></div>
             </div>
-          </div>
-
-          <div class="training-panel" data-tilt>
-            <div class="training-head">
-              <div class="training-mark">SU</div>
-              <div>
-                <div class="training-title">Smartovate × Subul Academy</div>
-                <div class="training-sub">Internal training tracks · Jun–Jul 2026 · not proctored exams</div>
+            <div class="cred-card" data-tilt>
+              <div class="cred-mark ibm">CIS</div>
+              <div class="cred-info">
+                <div class="cred-name">Network Security</div>
+                <div class="cred-issuer">Cisco</div>
               </div>
+              <div class="cred-check"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.7 3.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3-3a1 1 0 1 1 1.4-1.4L6 9.6l6.3-6.3a1 1 0 0 1 1.4 0z"/></svg><span>verified</span></div>
             </div>
-            <div class="training-tags">
-              <span class="ttag">AWS SAA-C03</span>
-              <span class="ttag">AWS Security Specialty</span>
-              <span class="ttag">AWS DevOps Engineer Pro</span>
-              <span class="ttag">Microsoft AZ-400</span>
-              <span class="ttag">Google Cloud Digital Leader</span>
-              <span class="ttag">KCNA</span>
-              <span class="ttag">CKA</span>
-              <span class="ttag">GSEC orientation</span>
+            <div class="cred-card" data-tilt>
+              <div class="cred-mark ets">HCF</div>
+              <div class="cred-info">
+                <div class="cred-name">Hedera Certified Foundation</div>
+                <div class="cred-issuer">Hashgraph Association · 26 Oct 2026</div>
+              </div>
+              <div class="cred-check"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.7 3.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3-3a1 1 0 1 1 1.4-1.4L6 9.6l6.3-6.3a1 1 0 0 1 1.4 0z"/></svg><span>verified</span></div>
+            </div>
+            <div class="cred-card" data-tilt>
+              <div class="cred-mark ets">HCD</div>
+              <div class="cred-info">
+                <div class="cred-name">Hedera Certified Developer Associate</div>
+                <div class="cred-issuer">Hashgraph Association · 31 Oct 2026</div>
+              </div>
+              <div class="cred-check"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.7 3.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3-3a1 1 0 1 1 1.4-1.4L6 9.6l6.3-6.3a1 1 0 0 1 1.4 0z"/></svg><span>verified</span></div>
             </div>
           </div>
         </div>
@@ -1169,7 +1237,7 @@
 
       <div class="contact-grid">
         <div>
-          <p class="contact-lead">Open for a final-year Cloud / DevOps internship. Prefer email for opportunities — I usually reply within a day.</p>
+          <p class="contact-lead">Final-year Cloud, DevOps, and DevSecOps engineer. Prefer email for opportunities — I usually reply within a day.</p>
           <div class="quicklinks">
             <a href="assets/cv-mohamed-ezzoghlami.pdf" download="Mohamed-Ezzoghlami-CV.pdf"><span class="flag">--resume</span> download_cv.pdf</a>
             <a href="mailto:zoghlamimohamed444@gmail.com"><span class="flag">--email</span> zoghlamimohamed444@gmail.com</a>
